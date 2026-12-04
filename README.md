@@ -339,6 +339,9 @@ things, and which one you get depends on the CLI version:
 | `hdf@2` | `baselines[]` — same as the default | **`profiles[]`** |
 | `hdf@3` | *not a version* | `baselines[]` |
 
+From hdf **3.8.0** there is no `hdf@1` schema at all: `--to hdf@1` produces the
+same document as `--to hdf@2`.
+
 In the Heimdall/SAF world "HDF" has always meant the exec-json `profiles[]`
 shape. hdf-libs **renumbered its own namespace between 3.4.1 and 3.5.1**, so the
 identical command changes meaning across an image bump:
