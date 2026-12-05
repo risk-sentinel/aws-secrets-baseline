@@ -1,0 +1,7 @@
+{
+  "database": "dolt",
+  "backend": "dolt",
+  "dolt_mode": "embedded",
+  "dolt_database": "rs_aws_secrets_baseline",
+  "project_id": "0070a64a-550a-4683-9518-b98153648d11"
+}
